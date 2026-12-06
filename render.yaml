@@ -1,6 +1,0 @@
-services:
-  - type: web
-    name: wolf-ninja
-    runtime: static
-    buildCommand: echo "Static portfolio ready"
-    staticPublishPath: .
